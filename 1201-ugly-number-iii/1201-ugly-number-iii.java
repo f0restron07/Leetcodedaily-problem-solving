@@ -20,3 +20,4 @@ class Solution {
         return q==0?p:gcd(q,p%q);
     }
 }
+
