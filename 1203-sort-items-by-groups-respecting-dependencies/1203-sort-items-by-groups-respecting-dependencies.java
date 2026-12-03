@@ -1,56 +1,63 @@
 class Solution {
     public int[] sortItems(int n, int m, int[] group, List<List<Integer>> beforeItems) {
-        int G = m;
-        for (int i = 0; i < n; i++) {
-            if (group[i] == -1) group[i] = G++;
+        for(int i=0;i<n;i++){
+            if(group[i]<0){
+                group[i]=m++;
+            }
         }
-
-        List<Integer>[] itemGraph = new ArrayList[n];
-        List<Integer>[] groupGraph = new ArrayList[G];
-        for (int i = 0; i < n; i++) itemGraph[i] = new ArrayList<>();
-        for (int i = 0; i < G; i++) groupGraph[i] = new ArrayList<>();
-        int[] itemIn = new int[n];
-        int[] groupIn = new int[G];
-
-        for (int i = 0; i < n; i++) {
-            for (int b : beforeItems.get(i)) {
-                itemGraph[b].add(i);
-                itemIn[i]++;
-                if (group[b] != group[i]) {
-                    groupGraph[group[b]].add(group[i]);
-                    groupIn[group[i]]++;
+        List<Integer>[] a=new List[n],b=new List[m];
+        int[] c=new int[n],d=new int[m];
+        for(int i=0;i<n;i++){
+            a[i]=new ArrayList<>();
+        }
+        for(int i=0;i<m;i++){
+            b[i]=new ArrayList<>();
+        }
+        for(int i=0;i<n;i++){
+            for(int j:beforeItems.get(i)){
+                a[j].add(i);
+                c[i]++;
+                if(group[j]!=group[i]){
+                    b[group[j]].add(group[i]);
+                    d[group[i]]++;
                 }
             }
         }
-
-        int[] itemOrder = topo(itemGraph, itemIn, n);
-        int[] groupOrder = topo(groupGraph, groupIn, G);
-        if (itemOrder.length == 0 || groupOrder.length == 0) return new int[0];
-
-        List<Integer>[] bucket = new ArrayList[G];
-        for (int i = 0; i < G; i++) bucket[i] = new ArrayList<>();
-        for (int item : itemOrder) bucket[group[item]].add(item);
-
-        int[] res = new int[n];
-        int idx = 0;
-        for (int g : groupOrder) {
-            for (int item : bucket[g]) res[idx++] = item;
+        int[] e=f(a,c),g=f(b,d);
+        if(e.length<n||g.length<m){
+            return new int[0];
         }
-        return res;
-    }
-
-    private int[] topo(List<Integer>[] graph, int[] indeg, int size) {
-        int[] order = new int[size];
-        int head = 0, tail = 0;
-        for (int i = 0; i < size; i++) {
-            if (indeg[i] == 0) order[tail++] = i;
+        List<Integer>[] h=new List[m];
+        for(int i=0;i<m;i++){
+            h[i]=new ArrayList<>();
         }
-        while (head < tail) {
-            int u = order[head++];
-            for (int v : graph[u]) {
-                if (--indeg[v] == 0) order[tail++] = v;
+        for(int i:e){
+            h[group[i]].add(i);
+        }
+        int[] l=new int[n];
+        int o=0;
+        for(int i:g){
+            for(int j:h[i]){
+                l[o++]=j;
             }
         }
-        return tail == size ? order : new int[0];
+        return l;
+    }
+    int[] f(List<Integer>[] p,int[] q){
+        int[] r=new int[q.length];
+        int s=0,t=0;
+        for(int i=0;i<q.length;i++){
+            if(q[i]==0){
+                r[t++]=i;
+            }
+        }
+        while(s<t){
+            for(int j:p[r[s++]]){
+                if(--q[j]==0){
+                    r[t++]=j;
+                }
+            }
+        }
+        return Arrays.copyOf(r,t);
     }
 }
