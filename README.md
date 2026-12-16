@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3665-twisted-mirror-path-count](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3693-climbing-stairs-ii) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3699-number-of-zigzag-arrays-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Array
 |  |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
