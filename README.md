@@ -462,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0877-stone-game) |
@@ -635,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0993-cousins-in-binary-tree) |
@@ -673,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0733-flood-fill) |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0865-smallest-subtree-with-all-the-deepest-nodes) |
 | [0993-cousins-in-binary-tree](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0993-cousins-in-binary-tree) |
@@ -961,6 +964,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0190-reverse-bits) |
 | [0401-binary-watch](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0401-binary-watch) |
+| [0672-bulb-switcher-ii](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0693-binary-number-with-alternating-bits) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/f0restron07/Leetcodedaily-problem-solving/tree/master/0868-binary-gap) |
