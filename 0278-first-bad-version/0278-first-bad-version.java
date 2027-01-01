@@ -1,17 +1,13 @@
-/* The isBadVersion API is defined in the parent class VersionControl.
-      boolean isBadVersion(int version); */
-
-public class Solution extends VersionControl {
-    public int firstBadVersion(int n) {
-        int start=1;
-        int end=n;
-        while(start<=end){
-            int mid=start+(end-start)/2;
-            if(isBadVersion(mid)){
-                end=mid-1;
-            }else{
-                start=mid+1;
+public class Solution extends VersionControl{
+    public int firstBadVersion(int n){
+        int a=1;
+        while(n>1){
+            int b=n/2;
+            if(!isBadVersion(a+b-1)){
+                a+=b;
             }
-        }return start;
+            n-=b;
+        }
+        return a;
     }
 }
